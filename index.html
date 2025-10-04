@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浜田高校オープンスクール 2025 - 参加者募集！</title>
+    <!-- Tailwind CSS CDNの読み込み -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- フォント設定 -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght400;600;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <style type="text/css">
+        /* -------------------------------------------------------------------
+            🎨 カラーコード変更エリア
+            ------------------------------------------------------------------- */
+        :root {
+            /* メインカラー (Primary Color): ページ全体の基調となる色 */
+            --color-primary: #5A2A9A; /* 濃い紫色に変更しました */
+            /* アクセントカラー (Accent Color): 特に目立たせたい部分の色 */
+            --color-accent: #FBBF24; /* Amber */
+        }
+        
+        /* -------------------------------------------------------------------
+            カスタムクラス定義
+            ------------------------------------------------------------------- */
+        
+        /* プライマリカラーを使用した背景色、文字色、ボーダー */
+        .bg-primary { background-color: var(--color-primary); }
+        .text-primary { color: var(--color-primary); }
+        .border-primary { border-color: var(--color-primary); }
+
+        /* アクセントカラーを使用した背景色、文字色、ボーダー */
+        .bg-accent { background-color: var(--color-accent); }
+        .text-accent { color: var(--color-accent); }
+        .border-accent { border-color: var(--color-accent); }
+        
+        /* -------------------------------------------------------------------
+            基本スタイル
+            ------------------------------------------------------------------- */
+
+        /* フォント設定をbodyに適用 */
+        body {
+            font-family: 'Noto Sans JP', 'Inter', sans-serif;
+        }
+
+        /* ボタンのホバーエフェクト */
+        .btn-primary:hover {
+            opacity: 0.9;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+
+        /* スピナーアニメーション */
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        .animate-spin-slow {
+            animation: spin 1.5s linear infinite;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- ヘッダー (メインカラー: bg-primary) -->
+    <header class="bg-primary text-white shadow-lg sticky top-0 z-10">
+        <div class="max-w-4xl mx-auto p-4 flex justify-between items-center">
+            <h1 class="text-xl md:text-2xl font-bold tracking-wider">
+                浜田高校オープンスクール 2025
+            </h1>
+            <!-- アクセントカラー: bg-accent -->
+            <a href="#register-form" class="bg-accent text-gray-900 font-semibold py-2 px-4 rounded-lg shadow-md transition duration-300 hover:opacity-80 text-sm">
+                今すぐ申し込む
+            </a>
+        </div>
+    </header>
+
+    <!-- メインコンテンツ -->
+    <main class="max-w-4xl mx-auto p-4 md:p-8">
+
+        <!-- ヒーローセクション -->
+        <section class="text-center mb-12 p-8 bg-white shadow-xl rounded-xl">
+            <!-- メインカラー: text-primary -->
+            <div class="text-4xl md:text-5xl font-extrabold mb-4 text-primary">
+                未来の自分に出会う1日！
+            </div>
+            <p class="text-xl md:text-2xl text-gray-600 mb-6">
+                浜田高校の学びと雰囲気を、肌で感じてみませんか？
+            </p>
+            <!-- アクセントカラー: bg-accent, border-accent -->
+            <a href="#register-form" class="inline-block bg-accent text-gray-900 btn-primary text-lg font-bold py-3 px-8 rounded-xl shadow-lg transition duration-300 transform hover:scale-[1.02] border-2 border-accent">
+                参加申し込みはこちら！ (無料)
+            </a>
+        </section>
+
+        <!-- オープンスクールの概要 -->
+        <section class="mb-12">
+            <!-- メインカラー: text-primary, アクセントカラー: border-accent -->
+            <h2 class="text-3xl font-bold mb-6 border-l-4 pl-3 border-accent text-primary">イベント概要</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- 日程 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100">
+                    <!-- アクセントカラー: text-accent -->
+                    <div class="text-xl font-bold mb-2 flex items-center">
+                        <span class="text-accent mr-2">📅</span> 日程
+                    </div>
+                    <!-- メインカラー: text-primary -->
+                    <p class="text-2xl font-extrabold text-primary mb-3">2025年 10月 4日 (土)</p>
+                    <p class="text-gray-600">受付開始: 12:30 / 開始: 13:00 / 終了予定: 17:00</p>
+                </div>
+                
+                <!-- 対象 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100">
+                    <!-- アクセントカラー: text-accent -->
+                    <div class="text-xl font-bold mb-2 flex items-center">
+                        <span class="text-accent mr-2">🧑‍🎓</span> 対象
+                    </div>
+                    <!-- メインカラー: text-primary -->
+                    <p class="text-2xl font-extrabold text-primary mb-3">現中学3年生 および 保護者の方</p>
+                    <p class="text-gray-600">※中学1・2年生のご参加も歓迎いたします。</p>
+                </div>
+                
+                <!-- プログラム -->
+                <div class="md:col-span-2 bg-white p-6 rounded-xl shadow-lg border border-gray-100">
+                    <!-- アクセントカラー: text-accent -->
+                    <div class="text-xl font-bold mb-3 flex items-center">
+                        <span class="text-accent mr-2">📋</span> 主なプログラム
+                    </div>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700 ml-4">
+                        <!-- メインカラー: text-primary -->
+                        <li><span class="font-semibold text-primary">高校紹介＆進路説明:</span> 浜田高校の特色ある学びをご紹介します。</li>
+                        <li>
+                            <span class="font-semibold text-primary">体験授業:</span> 実際の授業を高校教員が楽しく展開！
+                            <!-- 体験授業の詳細URLを追加 -->
+                            <a href="https://example.com/hamada-hs/trial-lessons" target="_blank" class="text-blue-600 hover:text-blue-800 hover:underline text-sm ml-2">[授業内容の詳細はこちら]</a>
+                        </li>
+                        <li>
+                            <span class="font-semibold text-primary">部活動見学・体験:</span> 熱気溢れる部活動の様子を見学できます。
+                            <!-- 部活動見学の詳細URLを追加 -->
+                            <a href="https://example.com/hamada-hs/club-activities" target="_blank" class="text-blue-600 hover:text-blue-800 hover:underline text-sm ml-2">[見学可能部活動の一覧]</a>
+                            <!-- 新規：部活動体験申し込みURLを追加 -->
+                            <a href="https://example.com/hamada-hs/club-experience-application" target="_blank" class="text-red-600 hover:text-red-800 hover:underline text-sm ml-2 font-bold">[部活動体験の申し込みはこちら]</a>
+                        </li>
+                        <li><span class="font-semibold text-primary">在校生との交流会:</span> リアルな高校生活について質問してみよう！</li>
+                    </ul>
+
+                    <!-- 新規：雨天時の部活動に関する注意書き -->
+                    <p class="mt-4 p-3 bg-red-50 border-l-4 border-red-500 text-red-700 text-sm rounded-lg">
+                        🚨 <span class="font-bold">【重要】雨天時の部活動について:</span> 
+                        屋外での活動を予定している部活動（硬式野球、サッカー、テニス、陸上など）は、雨天の場合、**屋内練習場や体育館などに場所が変更**になるか、活動内容が変更・中止となる場合があります。当日のご案内（校内掲示等）をご確認ください。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 申し込みフォーム -->
+        <section id="register-form" class="mb-12 p-6 bg-white shadow-xl rounded-xl border border-gray-200">
+            <!-- メインカラー: text-primary -->
+            <h2 class="text-3xl font-bold mb-6 text-center text-primary">参加申し込みフォーム</h2>
+            <!-- メッセージボックス (動的に色が変わる) -->
+            <div id="messageBox" class="hidden p-3 mb-4 rounded-lg text-center font-semibold text-white"></div>
+
+            <form id="registrationForm" class="space-y-4">
+                
+                <!-- 既存：お名前 (中学生) -->
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-700">お名前 (中学生) 漢字/ひらがな: <span class="text-red-500">*</span></label>
+                    <!-- メインカラー: focus:border-primary, focus:ring-primary -->
+                    <input type="text" id="name" name="name" required class="mt-1 block w-full p-3 border-2 border-gray-300 focus:border-primary focus:ring-primary rounded-lg shadow-sm">
+                </div>
+                
+                <!-- 新規：お名前 (カタカナ) -->
+                <div>
+                    <label for="nameKana" class="block text-sm font-medium text-gray-700">お名前 (中学生) カタカナ: <span class="text-red-500">*</span></label>
+                    <!-- メインカラー: focus:border-primary, focus:ring-primary -->
+                    <input type="text" id="nameKana" name="nameKana" required placeholder="例: ヤマダタロウ (全角カタカナ)" class="mt-1 block w-full p-3 border-2 border-gray-300 focus:border-primary focus:ring-primary rounded-lg shadow-sm">
+                </div>
+
+                <div>
+                    <label for="juniorHigh" class="block text-sm font-medium text-gray-700">中学校名: <span class="text-red-500">*</span></label>
+                    <!-- メインカラー: focus:border-primary, focus:ring-primary -->
+                    <input type="text" id="juniorHigh" name="juniorHigh" required class="mt-1 block w-full p-3 border-2 border-gray-300 focus:border-primary focus:ring-primary rounded-lg shadow-sm">
+                </div>
+                
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700">メールアドレス: <span class="text-red-500">*</span></label>
+                    <!-- メインカラー: focus:border-primary, focus:ring-primary -->
+                    <input type="email" id="email" name="email" required class="mt-1 block w-full p-3 border-2 border-gray-300 focus:border-primary focus:ring-primary rounded-lg shadow-sm">
+                </div>
+
+                <div>
+                    <label for="guests" class="block text-sm font-medium text-gray-700">保護者の参加人数 (本人除く): <span class="text-red-500">*</span></label>
+                    <!-- メインカラー: focus:border-primary, focus:ring-primary -->
+                    <select id="guests" name="guests" required class="mt-1 block w-full p-3 border-2 border-gray-300 focus:border-primary focus:ring-primary rounded-lg shadow-sm">
+                        <option value="0">0名</option>
+                        <option value="1" selected>1名</option>
+                        <option value="2">2名</option>
+                        <option value="3">3名</option>
+                    </select>
+                </div>
+                
+                <p class="text-xs text-gray-500 pt-2">
+                    <span class="text-red-500">*</span> は必須項目です。
+                </p>
+
+                <!-- メインカラー: bg-primary -->
+                <button type="submit" id="submitButton" class="w-full bg-primary text-white btn-primary text-xl font-bold py-3 rounded-lg shadow-md transition duration-300 hover:bg-opacity-90 flex items-center justify-center">
+                    <span id="buttonText">申し込みを確定する</span>
+                    <svg id="loadingSpinner" class="hidden animate-spin-slow h-5 w-5 text-white ml-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                </button>
+            </form>
+        </section>
+        
+        <!-- アクセス情報 -->
+        <section class="mb-12 p-6 bg-white shadow-xl rounded-xl border border-gray-200">
+            <!-- メインカラー: text-primary, アクセントカラー: border-accent -->
+            <h2 class="text-3xl font-bold mb-4 border-l-4 pl-3 border-accent text-primary">アクセス</h2>
+            <p class="text-lg font-semibold text-gray-700 mb-2">島根県立浜田高等学校</p>
+            <!-- 住所を太文字に変更 -->
+            <p class="text-gray-600 mb-4 font-bold">〒697-0026 島根県浜田市相生町3115</p>
+            <div class="text-sm text-gray-500">
+                <p>・JR浜田駅より徒歩約15分</p>
+                <!-- 駐車場の説明にunderlineクラスを追加 -->
+                <p class="underline">・当日、駐車場をご用意しておりますが、台数に限りがございます。可能な限り公共交通機関をご利用ください。</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="bg-gray-700 text-white p-4 text-center text-sm mt-8">
+        <p>島根県立浜田高等学校 オープンスクール事務局</p>
+        <p class="mt-1">お問い合わせ: 0855-XX-XXXX</p>
+    </footer>
+
+    <!-- JavaScript for Firebase Integration and Form Submission -->
+    <script type="module">
+        // Firebase CDN imports
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, addDoc, collection, setLogLevel, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // グローバル変数からFirebase設定を取得 (Canvas環境で提供されます)
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
+        const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : null;
+
+        let app, db, auth;
+
+        // UI要素の取得
+        const messageBox = document.getElementById('messageBox');
+        const registrationForm = document.getElementById('registrationForm');
+        const submitButton = document.getElementById('submitButton');
+        const buttonText = document.getElementById('buttonText');
+        const loadingSpinner = document.getElementById('loadingSpinner');
+
+        // メッセージ表示ヘルパー関数
+        const showMessage = (text, type = 'success') => {
+            messageBox.textContent = text;
+            // 既存のクラスを一度削除
+            messageBox.classList.remove('hidden', 'bg-green-500', 'bg-red-500');
+            if (type === 'success') {
+                messageBox.classList.add('bg-green-500');
+            } else {
+                messageBox.classList.add('bg-red-500');
+            }
+            // 5秒後に非表示にする
+            setTimeout(() => {
+                messageBox.classList.add('hidden');
+            }, 5000);
+        };
+
+        // スピナー表示/非表示を切り替える関数
+        const setFormSubmitting = (isSubmitting) => {
+            submitButton.disabled = isSubmitting;
+            if (isSubmitting) {
+                buttonText.textContent = '送信中...';
+                loadingSpinner.classList.remove('hidden');
+            } else {
+                buttonText.textContent = '申し込みを確定する';
+                loadingSpinner.classList.add('hidden');
+            }
+        };
+
+        // Exponential Backoff を使用した API 呼び出し関数
+        // (Firestore処理には組み込まれていませんが、将来的な外部API呼び出しに備えて残します)
+        async function fetchWithRetry(url, options, maxRetries = 5) {
+            for (let i = 0; i < maxRetries; i++) {
+                try {
+                    const response = await fetch(url, options);
+                    if (!response.ok && response.status === 429 && i < maxRetries - 1) {
+                        const delay = Math.pow(2, i) * 1000 + Math.random() * 1000;
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        continue;
+                    }
+                    return response;
+                } catch (error) {
+                    if (i < maxRetries - 1) {
+                        const delay = Math.pow(2, i) * 1000 + Math.random() * 1000;
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        continue;
+                    }
+                    throw error;
+                }
+            }
+            throw new Error("Failed to fetch after multiple retries.");
+        }
+
+
+        // Firebaseの初期化と認証
+        const initializeFirebase = async () => {
+            try {
+                if (firebaseConfig) {
+                    // Firebaseログレベルをデバッグに設定
+                    setLogLevel('debug');
+                    
+                    app = initializeApp(firebaseConfig);
+                    auth = getAuth(app);
+                    db = getFirestore(app);
+
+                    // 認証処理: カスタムトークンがあれば使用、なければ匿名認証
+                    if (initialAuthToken) {
+                        await signInWithCustomToken(auth, initialAuthToken);
+                        console.log("Firebase: Signed in with custom token.");
+                    } else {
+                        await signInAnonymously(auth);
+                        console.log("Firebase: Signed in anonymously.");
+                    }
+                } else {
+                    console.error("Firebase Config is missing.");
+                    showMessage('エラー: データベース設定がありません。', 'error');
+                }
+            } catch (error) {
+                console.error("Firebase initialization or sign-in failed:", error);
+                showMessage(`エラー: 認証に失敗しました (${error.message})`, 'error');
+            }
+        };
+
+        // フォーム送信処理
+        const handleFormSubmit = async (e) => {
+            e.preventDefault();
+            
+            // データベースの準備ができているか確認
+            if (!db || !auth.currentUser) {
+                showMessage('エラー: データベース接続がまだ完了していません。しばらくお待ちいただくか、ページをリロードしてください。', 'error');
+                return;
+            }
+
+            setFormSubmitting(true);
+
+            try {
+                // 認証済みユーザーID、または匿名ユーザーのためのランダムIDを取得
+                const userId = auth.currentUser?.uid || crypto.randomUUID();
+                
+                const formData = {
+                    name: document.getElementById('name').value,
+                    // カタカナの項目
+                    nameKana: document.getElementById('nameKana').value, 
+                    juniorHigh: document.getElementById('juniorHigh').value,
+                    email: document.getElementById('email').value,
+                    guests: parseInt(document.getElementById('guests').value),
+                    eventDate: '2025-10-04', // イベント日を固定で保存
+                    registrationTimestamp: serverTimestamp(), // サーバー側のタイムスタンプ
+                    userId: userId, // 登録者の認証ID
+                    appId: appId,
+                };
+                
+                // Firestoreのコレクションパスを設定
+                // パブリックデータパス: /artifacts/{appId}/public/data/open_school_registrations
+                const registrationCollectionRef = collection(db, 'artifacts', appId, 'public', 'data', 'open_school_registrations');
+                
+                // データをFirestoreに保存
+                await addDoc(registrationCollectionRef, formData);
+
+                showMessage(`✅ ${formData.name} 様、${formData.juniorHigh} 様の申し込みを受け付けました。ご登録データを保存しました。`, 'success');
+                registrationForm.reset();
+
+            } catch (error) {
+                console.error("Error writing document to Firestore: ", error);
+                showMessage(`⚠️ 申し込み処理中にエラーが発生しました: ${error.message}`, 'error');
+            } finally {
+                setFormSubmitting(false);
+            }
+        };
+
+        // イベントリスナーの設定
+        document.addEventListener('DOMContentLoaded', () => {
+            initializeFirebase();
+            registrationForm.addEventListener('submit', handleFormSubmit);
+        });
+    </script>
+</body>
+</html>
